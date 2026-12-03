@@ -1,0 +1,6 @@
+import { PageHero } from "@/components/PageHero";
+import { Reveal } from "@/components/Reveal";
+import { SectionHeading } from "@/components/SectionHeading";
+
+export const metadata={title:"Importar"};
+export default function Importar(){return <><PageHero eyebrow="Comércio" title="Informação para operadores de importação" description="Uma área própria para centralizar procedimentos, enquadramento, documentação e ligações institucionais úteis para importadores."/><section className="section-pad bg-white"><div className="container-apci"><Reveal><SectionHeading eyebrow="Em desenvolvimento" title="Um balcão digital de informação para importadores" description="Esta página está pronta para receber procedimentos oficiais, requisitos aduaneiros, pautas, formulários e perguntas frequentes após validação institucional."/></Reveal><div className="mt-10 grid gap-5 md:grid-cols-3">{["Procedimentos e requisitos","Documentos e formulários","Ligações para entidades competentes"].map((x,i)=><Reveal key={x} delay={i*80}><div className="rounded-[24px] border border-[#dbe7f3] bg-[#f8fbff] p-6"><span className="text-xs font-black text-[#0875e7]">0{i+1}</span><h2 className="mt-8 text-lg font-black text-[#081b2f]">{x}</h2></div></Reveal>)}</div></div></section></>}

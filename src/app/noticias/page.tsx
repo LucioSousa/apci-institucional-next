@@ -1,0 +1,6 @@
+import { PageHero } from "@/components/PageHero";
+import { Reveal } from "@/components/Reveal";
+import { news } from "@/lib/content";
+
+export const metadata={title:"Notícias"};
+export default function Noticias(){return <><PageHero eyebrow="Atualidade" title="Notícias, eventos e comunicados" description="Uma área editorial simples, contemporânea e preparada para ser gerida por CMS pela equipa da APCI."/><section className="section-pad bg-white"><div className="container-apci grid gap-5 md:grid-cols-2 lg:grid-cols-3">{news.map((n,i)=><Reveal key={n.title} delay={i*80}><article className="h-full overflow-hidden rounded-[26px] border border-[#dbe7f3] bg-white"><div className="h-44 bg-gradient-to-br from-[#eaf4ff] to-[#d4eaff] p-6"><div className="flex h-full items-end"><span className="rounded-full bg-white px-3 py-1.5 text-[10px] font-black uppercase tracking-[.14em] text-[#0875e7]">{n.tag}</span></div></div><div className="p-7"><div className="text-[10px] font-black tracking-[.15em] text-[#8b99a9]">{n.date}</div><h2 className="mt-4 text-xl font-black leading-7 text-[#081b2f]">{n.title}</h2><a href="https://apci.st" target="_blank" rel="noreferrer" className="mt-7 inline-flex text-sm font-black text-[#0875e7]">Consultar portal atual ↗</a></div></article></Reveal>)}</div></section></>}
